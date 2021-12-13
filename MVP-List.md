@@ -13,7 +13,7 @@
 **Bonus**
 - Multi-person Direct Message (full CRUD)
   - Users can create groups DMs on the fly
-- Search Messages
+- Search Messages (Read-only)
   - Users can search posts within a channel
-- Notifications
+- Notifications (???)
   - I am probably not going to get here, so no point in drafting this out
