@@ -1,8 +1,27 @@
+- As a user, I can read about the product on the splash page, so I understand what the product is.
+   - [ ] The splash page explains what the product is
 
+- As a logged-in user, I can join different servers, so I can interact with different groups of people.
+  - [ ] There is a button that creates a new server
+  - [ ] There is a button that deletes a server, if server owner
+  - [ ] There is a menu that allows user to switch servers
 
+- As a logged-in user, I can use different channels on a server, so I can keep conversations focused.
+  - [ ] There is menu that lets the user select a channel
+  - [ ] Clicking on a channel in the menu navigates the user to that channel
+  - [ ] There is a modal that allows user to create a channel, if server owner
 
+- As a logged-in user, I can send messages in the live chat in the channel, so I can interact with my co-workers and friends.
+  - [ ] There is a text area that allows the user to enter their message
+  - [ ] Pressing enter submits the message to the channel
+  - [ ] There is a message log of past messages
 
+- As a logged-in user, I can message specific people directly, so our conversations are private.
+  - [ ] Right-clicking on user name anywhere on the app creates a DM session.
+  - [ ] The DM sessions has a text area where user can type their messsages
+  - [ ] It also has a log of past conversations
 
+---
 ---
 ---
 
@@ -109,16 +128,3 @@ As a User, I would like to see at least basic styling on the signup and login fo
 **NOTE**: Specific style choices are up to you. But use common sense given your time, ability and wireframes. 
 **Acceptance Criteria**
 - [ ] Sign up and Login forms have been styled appropriately. 
-
-
-Create User Story for Feature A
-Read User Story for Feature A
-Update User Story for Feature A
-Delete User Story for Feature A
-
-Create User Story for Feature B
-Read User Story for Feature B
-Update User Story for Feature B
-Delete User Story for Feature B
-
-
